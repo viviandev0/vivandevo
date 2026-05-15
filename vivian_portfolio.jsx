@@ -91,14 +91,14 @@ const PROJECTS = [
 ];
 
 const SERVICES = [
-  { icon: "⚡", title: "Landing Pages", desc: "High-converting, visually stunning landing pages that turn visitors into clients." },
-  { icon: "🛒", title: "E-Commerce Websites", desc: "Full-featured online stores with smooth checkout, product management, and great UX." },
-  { icon: "🎨", title: "UI/UX Implementation", desc: "Transforming designs into pixel-perfect, interactive, responsive interfaces." },
-  { icon: "🔗", title: "Full-Stack Development", desc: "End-to-end web applications from database architecture to polished frontend." },
-  { icon: "🏥", title: "Health-Tech Solutions", desc: "Telemedicine platforms, patient portals, and health data dashboards." },
-  { icon: "📱", title: "Portfolio Websites", desc: "Premium personal portfolios for creatives, professionals, and businesses." },
-  { icon: "⛪", title: "Church & NGO Websites", desc: "Welcoming, information-rich sites for community organizations." },
-  { icon: "🖼️", title: "Graphic & Flyer Design", desc: "Consistent brand visuals, event flyers, and digital media content." },
+  { icon: "", title: "Landing Pages", desc: "High-converting, visually stunning landing pages that turn visitors into clients." },
+  { icon: "", title: "E-Commerce Websites", desc: "Full-featured online stores with smooth checkout, product management, and great UX." },
+  { icon: "", title: "UI/UX Implementation", desc: "Transforming designs into pixel-perfect, interactive, responsive interfaces." },
+  { icon: "", title: "Full-Stack Development", desc: "End-to-end web applications from database architecture to polished frontend." },
+  { icon: "", title: "Health-Tech Solutions", desc: "Telemedicine platforms, patient portals, and health data dashboards." },
+  { icon: "", title: "Portfolio Websites", desc: "Premium personal portfolios for creatives, professionals, and businesses." },
+  { icon: "", title: "Church & NGO Websites", desc: "Welcoming, information-rich sites for community organizations." },
+  { icon: "", title: "Graphic & Flyer Design", desc: "Consistent brand visuals, event flyers, and digital media content." },
 ];
 
 const STATS = [
@@ -442,8 +442,7 @@ export default function Portfolio() {
             Full-Stack Developer & Digital Creator
           </p>
           <p style={styles.tagline}>
-            I build scalable web applications, stunning interfaces, and health-tech solutions that solve real problems — from Calabar, Nigeria, for clients worldwide.
-          </p>
+            I build modern, scalable web applications and clean, high-performing interfaces that solve real business problems and deliver measurable results for clients worldwide.         </p>
           <div style={styles.btnRow}>
             <button className="btn-primary" style={styles.btnPrimary} onClick={() => scrollTo("Projects")}>View Projects →</button>
             <button className="btn-outline" style={styles.btnOutline} onClick={() => scrollTo("Contact")}>Hire Me</button>
@@ -464,14 +463,14 @@ export default function Portfolio() {
               <div style={styles.sectionLabel}>About Me</div>
               <h2 style={styles.sectionTitle}>Building the web,<br />one project at a time.</h2>
               <p style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.85, marginBottom: "1.2rem", fontSize: "0.95rem" }}>
-                Hi, I'm <strong style={{ color: "#00ff88" }}>Vivian Oguejiofor Chinwendu</strong> — a Full-Stack Software Developer and Graphic Designer based in Calabar, Nigeria. I'm passionate about building standout digital experiences, especially in health-tech.
+                Hi, I'm <strong style={{ color: "#00ff88" }}>Vivian Oguejiofor Chinwendu</strong> — aa Web Developer focused on building clean, modern, and high-performing websites and web applications that help businesses grow and operate more efficiently.
               </p>
               <p style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.85, marginBottom: "1.2rem", fontSize: "0.95rem" }}>
-                While pursuing a degree in Pharmacology at the University of Calabar, I've channeled medical knowledge into tech — creating solutions that bridge healthcare and technology. I'm a freelance designer and developer, comfortable working remotely or on-site.
-              </p>
+                I have built and delivered real-world projects including e-commerce websites for clothing businesses, student discipline tracking systems, registration platforms, and productivity tools like CareConnect and Rank Desk. Each project is designed with a strong focus on usability, performance, and real business value.              </p>
               <p style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.85, fontSize: "0.95rem" }}>
-                I love turning complex problems into simple, elegant interfaces. My work spans e-commerce, health platforms, church websites, business tools, and creative design — always delivering quality that impresses clients internationally.
-              </p>
+                I specialize in turning ideas into fully functional digital products with clean UI, responsive design, and scalable architecture. I also work closely with clients to understand requirements clearly and deliver solutions that match their goals.              </p>
+             <p style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.85, fontSize: "0.95rem" }}>
+                If you’re looking for a reliable developer who builds professional, user-friendly, and result-driven web solutions, I’m ready to help bring your idea to life.          </p>    
               <div style={{ marginTop: "2rem", display: "flex", gap: "1rem", flexWrap: "wrap" }}>
                 <div style={{ background: "rgba(0,255,136,0.06)", border: "1px solid rgba(0,255,136,0.15)", borderRadius: "10px", padding: "12px 20px", textAlign: "center" }}>
                   <div style={{ color: "#00ff88", fontWeight: 800, fontSize: "1.3rem", fontFamily: "'Syne', sans-serif" }}>$12/hr</div>
